@@ -1,0 +1,96 @@
+GreenPulse Front-end Selenium Report
+Date: 2026-12-18 10:12:44   URL: http://localhost:5173
+Tests run: 43   Passed: 39   Failed: 0   Errors: 2   Skipped: 2
+
+Test                                                Status  Time(s)  Detail
+--------------------------------------------------------------------------------------------------------------
+test_01_landing_page                                PASS    1.82     
+test_02_landing_navigation                          PASS    1.94     
+test_03_login_register_links_switch                 PASS    0.92     
+test_04_register_form_validation                    PASS    1.17     
+test_05_register_new_user                           PASS    2.32     
+test_06_logout                                      PASS    1.05     
+test_07_register_duplicate_email_rejected           PASS    1.52     
+test_08_login_wrong_password                        PASS    2.41     
+test_09_login_success_and_persistence               PASS    2.31     
+test_10_protected_routes_redirect_to_login          PASS    2.23     
+test_11_sidebar_navigation_all_pages                PASS    4.88     
+test_12_unknown_route_redirects                     PASS    0.49     
+test_13_mobile_menu_toggle                          PASS    1.75     
+test_14_explorer_is_public_and_loads                PASS    0.93     
+test_15_explorer_state_selection_updates_chart      PASS    0.99     
+test_16_explorer_year_selection                     ERROR   15.96    TimeoutException: Message: 
+test_17_explorer_state_chips_sync_with_dropdown     PASS    1.12     
+test_18_explorer_map_or_fallback_displayed          ERROR   15.99    TimeoutException: Message:
+test_19_compare_requires_two_states                 PASS    2.59     
+test_20_compare_limits_to_three_and_can_deselect    PASS    1.11     
+test_21_compare_shows_chart_and_table               PASS    1.68     
+test_22_footprint_default_calculation               PASS    1.3      
+test_23_footprint_renewable_changes_result          PASS    1.16     
+test_24_footprint_diet_changes_result               PASS    0.9      
+test_25_footprint_input_validation                  PASS    0.66     
+test_26_footprint_save_entry_and_diary              PASS    1.57     
+test_27_footprint_result_placeholder_before_calculationPASS    0.52     
+test_28_dashboard_cards_after_saving_entry          PASS    0.65     
+test_29_dashboard_green_advisor                     PASS    1.34     
+test_30_simulator_default_scenario                  PASS    0.57     
+test_31_simulator_sliders_update_result             PASS    0.82     
+test_32_simulator_baseline_input                    PASS    0.97     
+test_33_missions_list                               PASS    0.7      
+test_34_complete_mission_once_only                  PASS    1.37     
+test_35_quiz_answer_submit_review_replay            PASS    1.53     
+test_36_garden_reflects_activities                  PASS    0.78     
+test_37_leaderboard_table                           PASS    0.67     
+test_38_pledge_added_and_counted                    PASS    1.35     
+test_39_pledge_too_short_rejected                   PASS    0.76     
+test_40_tree_equivalent_estimate                    PASS    0.85     
+test_41_normal_user_cannot_open_admin               PASS    0.59     
+test_42_admin_panel_overview                        SKIP    0.0      Set ADMIN_EMAIL and ADMIN_PASSWORD to run admin tests
+test_43_admin_adds_quiz_question_and_challenge      SKIP    0.0      Set ADMIN_EMAIL and ADMIN_PASSWORD to run admin tests
+
+FULL TRACEBACKS
+
+test_16_explorer_year_selection (__main__.GreenPulseFrontend.test_16_explorer_year_selection)
+Traceback (most recent call last):
+  File [35m"C:\Users\DIVYA YALIGAR\Downloads\GreenPulse-Project-Updated\greenpulse-carbon-footprint\selenium-tests\run_frontend_tests.py.py"[0m, line [35m346[0m, in [35mtest_16_explorer_year_selection[0m
+    [31mself.wait.until[0m[1;31m(lambda d: year in d.find_element(By.CSS_SELECTOR, ".map-selected").text[0m
+    [31m~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+                    [1;31mor "No record" in d.find_element(By.CSS_SELECTOR, ".map-selected").text)[0m
+                    [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"C:\Users\DIVYA YALIGAR\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py"[0m, line [35m121[0m, in [35muntil[0m
+    raise TimeoutException(message, screen, stacktrace)
+[1;35mselenium.common.exceptions.TimeoutException[0m: [35mMessage: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6bea72c85]
+	(No symbol) [0x7ff6be974b20]
+	(No symbol) [0x7ff6be7e4313]
+	(No symbol) [0x7ff6befefb11]
+	(No symbol) [0x7ff6befefd6c]
+	(No symbol) [0x7ff6bf01e117]
+	(No symbol) [0x7ff6be818551]
+	(No symbol) [0x7ff6be7fd3f1]
+	(No symbol) [0x7ff6be7fe723]
+	(No symbol) [0x7ff6beed6cdf]
+	(No symbol) [0x7ff6beef83b8]
+	(No symbol) [0x7ff6beeeca88]
+	(No symbol) [0x7ff6beb9aede]
+	(No symbol) [0x7ff6be984003]
+	(No symbol) [0x7ff6be97ebd4]
+	(No symbol) [0x7ff6be97ed64]
+	(No symbol) [0x7ff6be96796c]
+	(No symbol) [0x7ffd99e1dda7]
+	(No symbol) [0x7ffd9bdd9c6c]
+[0m
+
+
+test_18_explorer_map_or_fallback_displayed (__main__.GreenPulseFrontend.test_18_explorer_map_or_fallback_displayed)
+Traceback (most recent call last):
+  File [35m"C:\Users\DIVYA YALIGAR\Downloads\GreenPulse-Project-Updated\greenpulse-carbon-footprint\selenium-tests\run_frontend_tests.py.py"[0m, line [35m359[0m, in [35mtest_18_explorer_map_or_fallback_displayed[0m
+    [31mself.wait.until[0m[1;31m(lambda d: d.find_elements(By.CSS_SELECTOR, "svg.india-map, .map-fallback"))[0m
+    [31m~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"C:\Users\DIVYA YALIGAR\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py"[0m, line [35m121[0m, in [35muntil[0m
+    raise TimeoutException(message, screen, stacktrace)
+[1;35mselenium.common.exceptions.TimeoutException[0m: [35mMessage: 
+[0m
+
